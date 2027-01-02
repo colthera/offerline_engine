@@ -1,0 +1,503 @@
+## Offerline scan · 2027-01-02T15:07:17.218Z
+240 of 464 boards read in 602s with 1461 requests. 129116 US jobs, 39 new.
+
+**Failed (224)** · by reason: 404 ×3, 429 ×217, fetch failed ×3, Unexpected token '<', "<!DOCTYPE "... is not valid JSON ×1
+- 3M (workday): HTTP 429
+- Abnormal AI (greenhouse): HTTP 404
+- Accenture (workday): HTTP 429
+- Ace Hardware (workday): HTTP 429
+- Adobe (workday): HTTP 429
+- AES (workday): HTTP 429
+- Air Liquide (workday): HTTP 429
+- Air Products (workday): HTTP 429
+- Albemarle (workday): HTTP 429
+- Alcon (workday): HTTP 429
+- Allegion (workday): HTTP 429
+- Ally Financial (workday): HTTP 429
+- Altera (workday): HTTP 429
+- AMD (jibe): fetch failed
+- Amentum (workday): HTTP 429
+- American Electric Power (workday): HTTP 429
+- Amgen (workday): HTTP 429
+- Analog Devices (workday): HTTP 429
+- Applied Materials (workday): HTTP 429
+- Arctic Wolf (workday): HTTP 429
+- Armanino (workday): HTTP 429
+- AstraZeneca (workday): HTTP 429
+- AT&T (workday): HTTP 429
+- athenahealth (workday): HTTP 429
+- Axalta Coating Systems (workday): HTTP 429
+- Axcelis Technologies (workday): HTTP 429
+- Baker Tilly (workday): HTTP 429
+- Bank of America (workday): HTTP 429
+- Barclays (workday): HTTP 429
+- Barry-Wehmiller (workday): HTTP 429
+- Baxter (workday): HTTP 429
+- BD (workday): HTTP 429
+- Bentley Systems (workday): HTTP 429
+- Biogen (workday): HTTP 429
+- BlackRock (workday): HTTP 429
+- Blackstone (workday): HTTP 429
+- BMO (workday): HTTP 429
+- Boeing (workday): HTTP 429
+- Bristol Myers Squibb (workday): HTTP 429
+- Broadcom (workday): HTTP 429
+- Broadridge Financial Solutions (workday): HTTP 429
+- Brunswick Corporation (workday): HTTP 429
+- Cadence Design Systems (workday): HTTP 429
+- Cardinal Health (workday): HTTP 429
+- Carrier (workday): HTTP 429
+- Catalent (workday): HTTP 429
+- Cboe Global Markets (workday): HTTP 429
+- CDW (workday): HTTP 429
+- Centene (workday): HTTP 429
+- Chemours (workday): HTTP 429
+- Chewy (workday): HTTP 429
+- CIBC (workday): HTTP 429
+- Ciena (workday): HTTP 429
+- Cisco (workday): HTTP 429
+- Citi (workday): HTTP 429
+- Cloudera (workday): HTTP 429
+- Colliers (workday): HTTP 429
+- Columbia Sportswear (workday): HTTP 429
+- Convatec (workday): HTTP 429
+- Covestro (workday): HTTP 429
+- Crate & Barrel Holdings (workday): HTTP 429
+- Cribl (greenhouse): HTTP 404
+- CrowdStrike (workday): HTTP 429
+- Cursor / Anysphere (ashby): HTTP 404
+- Cushman & Wakefield (workday): HTTP 429
+- CVS Health (workday): HTTP 429
+- Danaher (workday): HTTP 429
+- Deckers Brands (workday): HTTP 429
+- Dentsu (workday): HTTP 429
+- Dexcom (workday): HTTP 429
+- Dick's Sporting Goods (workday): HTTP 429
+- Docusign (jibe): Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+- Dow (workday): HTTP 429
+- Dow Jones (workday): HTTP 429
+- DuPont (workday): HTTP 429
+- DXC Technology (workday): HTTP 429
+- eBay (workday): HTTP 429
+- Edwards Lifesciences (workday): HTTP 429
+- Elanco (workday): HTTP 429
+- Elevance Health (workday): HTTP 429
+- Enbridge (workday): HTTP 429
+- Entegris (workday): HTTP 429
+- Eversource Energy (workday): HTTP 429
+- Exelon (jibe): fetch failed
+- F5 (workday): HTTP 429
+- FIS (workday): HTTP 429
+- Fiserv (workday): HTTP 429
+- Flex Ltd. (workday): HTTP 429
+- FormFactor (workday): HTTP 429
+- Fox Corporation (workday): HTTP 429
+- Fractal Analytics (workday): HTTP 429
+- Gap Inc. (workday): HTTP 429
+- Gartner (workday): HTTP 429
+- GE Appliances (workday): HTTP 429
+- GE HealthCare (workday): HTTP 429
+- GE Vernova (workday): HTTP 429
+- Generac (workday): HTTP 429
+- General Dynamics Information Technology (workday): HTTP 429
+- General Mills (workday): HTTP 429
+- General Motors (workday): HTTP 429
+- Genesys (workday): HTTP 429
+- GFL Environmental (workday): HTTP 429
+- GlobalFoundries (workday): HTTP 429
+- Greif (workday): HTTP 429
+- GSK (workday): HTTP 429
+- Hewlett Packard Enterprise (workday): HTTP 429
+- HP Inc. (workday): HTTP 429
+- Huntsman (workday): HTTP 429
+- Huron (workday): HTTP 429
+- Iberdrola / Avangrid (workday): HTTP 429
+- Ingram Micro (workday): HTTP 429
+- Insulet (workday): HTTP 429
+- Integer Holdings (workday): HTTP 429
+- Intel (workday): HTTP 429
+- IQVIA (workday): HTTP 429
+- Iron Mountain (workday): HTTP 429
+- Itron (workday): HTTP 429
+- Jabil (workday): HTTP 429
+- Johnson Controls (workday): HTTP 429
+- Kimberly-Clark (workday): HTTP 429
+- KLA (workday): HTTP 429
+- Labcorp (workday): HTTP 429
+- Lamb Weston (workday): HTTP 429
+- Land O'Lakes (workday): HTTP 429
+- Lattice Semiconductor (workday): HTTP 429
+- Levi Strauss & Co. (workday): HTTP 429
+- Logitech (workday): HTTP 429
+- Lumentum (workday): HTTP 429
+- M&T Bank (workday): HTTP 429
+- Maersk (workday): HTTP 429
+- Manulife / John Hancock (workday): HTTP 429
+- Marathon Petroleum (workday): HTTP 429
+- Marvell Technology (workday): HTTP 429
+- Mastercard (workday): HTTP 429
+- McKesson (workday): HTTP 429
+- Medtronic (workday): HTTP 429
+- Merck & Co. (workday): HTTP 429
+- Microchip Technology (workday): HTTP 429
+- Micron Technology (workday): HTTP 429
+- MKS Inc. (workday): HTTP 429
+- Moderna (workday): HTTP 429
+- Mondelēz International (workday): HTTP 429
+- Morgan Stanley (workday): HTTP 429
+- Motorola Solutions (workday): HTTP 429
+- Nationwide (workday): HTTP 429
+- NCR Voyix (workday): HTTP 429
+- New Balance (workday): HTTP 429
+- Nike (workday): HTTP 429
+- NiSource (workday): HTTP 429
+- Nordic Consulting (workday): HTTP 429
+- Northrop Grumman (workday): HTTP 429
+- NTT DATA (workday): HTTP 429
+- Nvidia (workday): HTTP 429
+- Omnicom (workday): HTTP 429
+- ONEOK (workday): HTTP 429
+- Onto Innovation (workday): HTTP 429
+- Organon (workday): HTTP 429
+- Palo Alto Networks (workday): HTTP 429
+- PayPal (workday): HTTP 429
+- PepsiCo (jibe): fetch failed
+- Pfizer (workday): HTTP 429
+- Plains All American (workday): HTTP 429
+- PNC (workday): HTTP 429
+- Procter & Gamble (workday): HTTP 429
+- Proofpoint (workday): HTTP 429
+- Protiviti (workday): HTTP 429
+- Prudential Financial (workday): HTTP 429
+- PTC (workday): HTTP 429
+- PVH (workday): HTTP 429
+- PwC (workday): HTTP 429
+- Raymond James (workday): HTTP 429
+- Regal Rexnord (workday): HTTP 429
+- Regeneron (workday): HTTP 429
+- RELX (workday): HTTP 429
+- Remitly (workday): HTTP 429
+- ResMed (workday): HTTP 429
+- Robert Half (workday): HTTP 429
+- Rockwell Automation (workday): HTTP 429
+- RSM US (workday): HTTP 429
+- RTX (workday): HTTP 429
+- Ryder System (workday): HTTP 429
+- S&P Global (workday): HTTP 429
+- SailPoint (workday): HTTP 429
+- Saputo (workday): HTTP 429
+- ScottsMiracle-Gro (workday): HTTP 429
+- Semtech (workday): HTTP 429
+- Shell (workday): HTTP 429
+- Siemens Healthineers (workday): HTTP 429
+- Skechers (workday): HTTP 429
+- Snap (workday): HTTP 429
+- Solenis (workday): HTTP 429
+- SS&C Technologies (workday): HTTP 429
+- Stanley Black & Decker (workday): HTTP 429
+- State Street (workday): HTTP 429
+- Stryker (workday): HTTP 429
+- Sun Life (workday): HTTP 429
+- Synechron (workday): HTTP 429
+- Sysco (workday): HTTP 429
+- TD Bank (workday): HTTP 429
+- TD SYNNEX (workday): HTTP 429
+- TelevisaUnivision (workday): HTTP 429
+- The Campbell's Company (workday): HTTP 429
+- The Cigna Group (workday): HTTP 429
+- The Clorox Company (workday): HTTP 429
+- The Coca-Cola Company (workday): HTTP 429
+- The E.W. Scripps Company (workday): HTTP 429
+- Thermo Fisher Scientific (workday): HTTP 429
+- Thomson Reuters (workday): HTTP 429
+- TJX Companies (workday): HTTP 429
+- TransUnion (workday): HTTP 429
+- Trend Micro (workday): HTTP 429
+- Trimble (workday): HTTP 429
+- Tyson Foods (workday): HTTP 429
+- U.S. Bank (workday): HTTP 429
+- USAA (workday): HTTP 429
+- VF Corporation (workday): HTTP 429
+- Viatris (workday): HTTP 429
+- Vistra (workday): HTTP 429
+- Warner Bros. Discovery (workday): HTTP 429
+- Wells Fargo (workday): HTTP 429
+- Xcel Energy (workday): HTTP 429
+- Zayo Group (workday): HTTP 429
+- Zillow (workday): HTTP 429
+- Zoetis (workday): HTTP 429
+
+**Read fine but under 20 US jobs (12)**
+- Atlassian (atlassian): 0 US of 0 read · other locations: 
+- Betterment (greenhouse): 14 US of 14 read · other locations: 
+- Genpact (workday): 9 US of 200 read · other locations: 1401-G-India: Stellar, STPI, Noida / 6004-G-Poland Spolka: Chorzowska 6 street, Katowice, Poland / 1401-G-India: 14-45, Uppal, STPI, Hyderabad / 1401-G-India: ITES SEZ Building No. 7, Sector-135 Noida / 1401-G-India: 1-6 FL, Surya Park, STPI, Bangalore / 1401-GIPL: Centaurus by Phoenix, Floor 1 Hyderabad
+- Kohl's (workday): 9 US of 200 read · other locations: Ashland (1510) / Doylestown (0655) / Biddeford (1516) / Plantation (1249) / Oceanside (0418) / Darboy (0113)
+- Kyndryl (workday): 0 US of 0 read · other locations: 
+- Marriott International (oraclehcm): 15 US of 200 read · other locations: Hyderabad, Telangana, India; IN / Mumbai, Maharashtra, India; IN / Hyderabad, Telangana, India; IN; India / Ahmedabad, Gujarat, India; IN / India; IN / Agra, Uttar Pradesh, India; IN; Uttar Pradesh, India
+- Otis Worldwide (workday): 17 US of 200 read · other locations: Columbretes 7 Local 1-B, 12594 OROPESA DEL MAR/ORPESA, Spain / LOC3430: 28th Floor, Pearl River Tower, No.15 Zhujiangxi Road, Guangzhou, Tianhe District, Guangdong, China / Wester Region - 9th Floor, Magnus Tower, Mindspace, Link Road, Malad (West), MUMBAI-400064, India / EGE BOLGE- GÜNEY EGE / LOC3301: Room 1903 1904-1, Dongxian Building, No.33, Lane 1228, Jiangchang Road, Jing'an District, Shanghai / LOC3386: Room 1001-1003, 10th Floor, Mingyu Financial Plaza, 35 Dongdajie Zidou Section, Jinjiang District, Chengdu, Sichuan, China
+- ServiceNow (smartrecruiters): 0 US of 0 read · other locations: 
+- ServiceTitan (workday): 0 US of 0 read · other locations: 
+- Spotify (lever): 0 US of 0 read · other locations: 
+- Synchrony (workday): 5 US of 10 read · other locations: Central Region Engagement Hub IN / Muntinlupa (Filinvest 3) PH
+- Trellix (workday): 16 US of 49 read · other locations: Germany, Paderborn / Remote Mexico / England, Aylesbury / Remote Colombia / India, Bangalore / Remote Belgium
+
+**A response slower than 9s this scan (0)**
+
+**Drop candidates: slow or failing in most off-peak scans on 2 days in a row (252)** · confirm before removing
+- 3M (workday)
+- Abbott (workday)
+- Abnormal AI (greenhouse)
+- Accenture (workday)
+- Ace Hardware (workday)
+- Adobe (workday)
+- AES (workday)
+- Air Liquide (workday)
+- Air Products (workday)
+- Alcon (workday)
+- Allegion (workday)
+- Ally Financial (workday)
+- Altera (workday)
+- AMD (jibe)
+- Amentum (workday)
+- Ameren (workday)
+- American Electric Power (workday)
+- Ameriprise Financial (workday)
+- Amgen (workday)
+- Analog Devices (workday)
+- Applied Materials (workday)
+- Arctic Wolf (workday)
+- Armanino (workday)
+- AstraZeneca (workday)
+- AT&T (workday)
+- athenahealth (workday)
+- Axalta Coating Systems (workday)
+- Axcelis Technologies (workday)
+- Baker Tilly (workday)
+- Bank of America (workday)
+- Barclays (workday)
+- Barry-Wehmiller (workday)
+- Baxter (workday)
+- BD (workday)
+- Bentley Systems (workday)
+- Biogen (workday)
+- BlackRock (workday)
+- Blackstone (workday)
+- BMO (workday)
+- Boeing (workday)
+- Booz Allen Hamilton (workday)
+- Bristol Myers Squibb (workday)
+- Broadcom (workday)
+- Broadridge Financial Solutions (workday)
+- Brunswick Corporation (workday)
+- Burlington Stores (workday)
+- Cadence Design Systems (workday)
+- Cardinal Health (workday)
+- Carrier (workday)
+- Catalent (workday)
+- Cboe Global Markets (workday)
+- CDW (workday)
+- Cencora (workday)
+- Centene (workday)
+- Chemours (workday)
+- Chevron (workday)
+- Chewy (workday)
+- CIBC (workday)
+- Ciena (workday)
+- Cisco (workday)
+- Citi (workday)
+- Cloudera (workday)
+- CME Group (workday)
+- Colliers (workday)
+- Columbia Sportswear (workday)
+- Convatec (workday)
+- Covestro (workday)
+- Crate & Barrel Holdings (workday)
+- Cribl (greenhouse)
+- CrowdStrike (workday)
+- Cursor / Anysphere (ashby)
+- Cushman & Wakefield (workday)
+- CVS Health (workday)
+- Danaher (workday)
+- Deckers Brands (workday)
+- Dentsu (workday)
+- Dexcom (workday)
+- Dick's Sporting Goods (workday)
+- Docusign (jibe)
+- Dow (workday)
+- Dow Jones (workday)
+- Duke Energy (workday)
+- DuPont (workday)
+- DXC Technology (workday)
+- eBay (workday)
+- Edwards Lifesciences (workday)
+- Elanco (workday)
+- Elevance Health (workday)
+- Enbridge (workday)
+- Entegris (workday)
+- Eversource Energy (workday)
+- Exelon (jibe)
+- F5 (workday)
+- Fidelity Investments (workday)
+- Fifth Third Bank (workday)
+- FIS (workday)
+- Fiserv (workday)
+- Flex Ltd. (workday)
+- FormFactor (workday)
+- Fox Corporation (workday)
+- Fractal Analytics (workday)
+- Gap Inc. (workday)
+- Gartner (workday)
+- GE Appliances (workday)
+- GE HealthCare (workday)
+- GE Vernova (workday)
+- General Dynamics Information Technology (workday)
+- General Mills (workday)
+- General Motors (workday)
+- Genesys (workday)
+- GFL Environmental (workday)
+- Gilead Sciences (workday)
+- GlobalFoundries (workday)
+- Greif (workday)
+- GSK (workday)
+- Hewlett Packard Enterprise (workday)
+- HP Inc. (workday)
+- Humana (workday)
+- Huntsman (workday)
+- Huron (workday)
+- Iberdrola / Avangrid (workday)
+- Ingram Micro (workday)
+- Insulet (workday)
+- Integer Holdings (workday)
+- Intel (workday)
+- IQVIA (workday)
+- Iron Mountain (workday)
+- Itron (workday)
+- Jabil (workday)
+- JLL (workday)
+- Johnson Controls (workday)
+- Kimberly-Clark (workday)
+- KLA (workday)
+- Kyndryl (workday)
+- Labcorp (workday)
+- Lamb Weston (workday)
+- Land O'Lakes (workday)
+- Lattice Semiconductor (workday)
+- Leidos (workday)
+- Levi Strauss & Co. (workday)
+- Logitech (workday)
+- LPL Financial (workday)
+- Lumentum (workday)
+- M&T Bank (workday)
+- Maersk (workday)
+- Manulife / John Hancock (workday)
+- Marathon Petroleum (workday)
+- Marvell Technology (workday)
+- Mastercard (workday)
+- McKesson (workday)
+- Medline (workday)
+- Medtronic (workday)
+- Merck & Co. (workday)
+- Microchip Technology (workday)
+- Micron Technology (workday)
+- MKS Inc. (workday)
+- Moderna (workday)
+- Mondelēz International (workday)
+- Morgan Stanley (workday)
+- Motorola Solutions (workday)
+- Nationwide (workday)
+- NCR Voyix (workday)
+- New Balance (workday)
+- Nexstar Media Group (workday)
+- Nike (workday)
+- NiSource (workday)
+- Nordic Consulting (workday)
+- Northrop Grumman (workday)
+- NTT DATA (workday)
+- Nvidia (workday)
+- Omnicom (workday)
+- ONEOK (workday)
+- Onto Innovation (workday)
+- Organon (workday)
+- Pacific Life (workday)
+- Palo Alto Networks (workday)
+- PayPal (workday)
+- PepsiCo (jibe)
+- Pfizer (workday)
+- Plains All American (workday)
+- PNC (workday)
+- Procter & Gamble (workday)
+- Proofpoint (workday)
+- Protiviti (workday)
+- Prudential Financial (workday)
+- PTC (workday)
+- PVH (workday)
+- PwC (workday)
+- QTS Data Centers (workday)
+- Raymond James (workday)
+- Red Hat (workday)
+- Regal Rexnord (workday)
+- Regeneron (workday)
+- RELX (workday)
+- Remitly (workday)
+- ResMed (workday)
+- Robert Half (workday)
+- Rockwell Automation (workday)
+- RSM US (workday)
+- RTX (workday)
+- Ryder System (workday)
+- S&P Global (workday)
+- SailPoint (workday)
+- Saputo (workday)
+- ScottsMiracle-Gro (workday)
+- Semtech (workday)
+- ServiceTitan (workday)
+- Shell (workday)
+- Siemens Healthineers (workday)
+- SiFive (workday)
+- Skechers (workday)
+- Snap (workday)
+- Solenis (workday)
+- SS&C Technologies (workday)
+- Stanley Black & Decker (workday)
+- State Street (workday)
+- Stryker (workday)
+- Sun Life (workday)
+- Synchrony (workday)
+- Synechron (workday)
+- Sysco (workday)
+- Target (workday)
+- TD Bank (workday)
+- TD SYNNEX (workday)
+- TelevisaUnivision (workday)
+- The Campbell's Company (workday)
+- The Cigna Group (workday)
+- The Clorox Company (workday)
+- The Coca-Cola Company (workday)
+- The E.W. Scripps Company (workday)
+- Thermo Fisher Scientific (workday)
+- Thomson Reuters (workday)
+- TJX Companies (workday)
+- TransUnion (workday)
+- Trellix (workday)
+- Trend Micro (workday)
+- Trimble (workday)
+- Truist (workday)
+- Tyson Foods (workday)
+- U.S. Bank (workday)
+- USAA (workday)
+- VF Corporation (workday)
+- Viatris (workday)
+- Vistra (workday)
+- Warner Bros. Discovery (workday)
+- Wells Fargo (workday)
+- Workday (workday)
+- Xcel Energy (workday)
+- Yahoo (workday)
+- Zayo Group (workday)
+- Zillow (workday)
+- Zoetis (workday)
+
+**Slow only in the busy window (0)** · noted, not dropped: none
+
+**When boards were slow, last 3 days (Pacific hour: slow responses)** · busy window 12:00-13:00
+0:00 9 · 1:00 9 · 2:00 10 · 3:00 9 · 4:00 9 · 5:00 9 · 6:00 10 · 7:00 9 · 8:00 10 · 9:00 7 · 10:00 9 · 11:00 10 · 12:00 10 · 13:00 10 · 14:00 10 · 15:00 9 · 16:00 9 · 17:00 10 · 18:00 9 · 19:00 9 · 20:00 9 · 21:00 9 · 22:00 9 · 23:00 70
